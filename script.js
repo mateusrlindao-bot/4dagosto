@@ -15,7 +15,7 @@ resultado = numero1 - numero2;
 alert ("O resultado da idade é: " + resultado);
 soma = numero1 + numero2;
 sub = numero1 - numero2;
-multi = numero1 * numero2;
+mult = numero1 * numero2;
 div = numero1 / numero2;
 alert (" o resultado é: \nSOMA: " + soma + " \nSUBTRAÇÃO: " + sub + " \nMULTIPLICAÇÃO: " + mult + " \nDIVISÃO: " + div)
 
