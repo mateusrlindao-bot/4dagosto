@@ -7,6 +7,8 @@ let sub;
 let mult;
 let div;
 
+function calculadora() {
+
 nome = prompt ("Qual é o seu Nome?")
 alert("Olá, " + nome + "! Seja bem vindo a o qg dos maloka");
 numero1 = 2026;
@@ -20,10 +22,7 @@ div = numero1 / numero2;
 alert (" o resultado é: \nSOMA: " + soma + " \nSUBTRAÇÃO: " + sub + " \nMULTIPLICAÇÃO: " + mult + " \nDIVISÃO: " + div)
 
 
-
-
-
-
+}
 
 
 
